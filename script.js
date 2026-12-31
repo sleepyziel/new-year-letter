@@ -249,4 +249,10 @@ function closeLetter() {
   openBtn.focus({ preventScroll: true });
 }
 
-
+sealBtn.addEventListener("click", openLetter);
+openBtn.addEventListener("click", openLetter);
+$("#backBtn").addEventListener("click", () => history.back());
+window.addEventListener("popstate", () => {
+  if (lightbox.open) lightbox.close();
+  if (!history.state?.letter) closeLetter();
+});
