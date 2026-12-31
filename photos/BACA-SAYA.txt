@@ -1,0 +1,1 @@
+Taruh fotomu di folder ini (mis. foto1.jpg), lalu isi "src" di bagian CONFIG pada script.js.
